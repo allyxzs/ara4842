@@ -1,0 +1,10 @@
+name: ara4842
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Sustainable Fashion Chronicler — sustainable fashion chronicler with timeline, milestones, notes and retrospective (ARA 4842, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4842:
+    main: src/main.cr
